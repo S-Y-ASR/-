@@ -2537,8 +2537,9 @@ const p = palaceAssignment.find(
 const isMing = palaceName === life_branch;
 const isShen = palaceName === body_branch;
 const isZaiBo = p?.palace === '財帛';
-const isKanroku = p?.palace === '官禄'
-const isSeni = p?.palace === '遷移'
+const isKanroku = p?.palace === '官禄';
+const isSeni = p?.palace === '遷移';
+const isFukutoku = p?.palace ==='福徳';
 
 
 const palaceLabel = [...new Set([
@@ -2686,7 +2687,7 @@ const mainStarsInPalace = Object.entries(mainStarPositions)
 
 
 return `
-<div class="palace-cell ${isMing ? 'ming-palace' : ''} ${isZaiBo ? 'zai-bo-palace' : ''} ${isSeni ? 'senni-palace' : ''} ${isKanroku ? 'kanroku-palace' : ''} ">
+<div class="palace-cell ${isMing ? 'ming-palace' : ''} ${isFukutoku ? 'Fukutoku-palace' : ''} ${isZaiBo ? 'zai-bo-palace' : ''} ${isSeni ? 'senni-palace' : ''} ${isKanroku ? 'kanroku-palace' : ''} ">
 
      <div class="twelve-palace">
       ${palaceLabel}
