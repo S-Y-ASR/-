@@ -176,6 +176,12 @@ body {
   margin-bottom: 2rem;
 }
 
+.hero-sub2 {
+  font-size: 0.9rem;
+  line-height: 1.8;
+  color: var(--text-dim);
+  margin-bottom: 2rem;
+}
 /* ===== ボタン ===== */
 .btn-primary {
   display: inline-block;
